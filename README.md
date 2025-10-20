@@ -3,6 +3,8 @@
 This project is a **blog built using Wagtail and Django** with the default Wagtail styling. It demonstrates creating hierarchical pages, authors, tags, and image galleries in a professional content management setup. The project was initialized with the `wagtail start mysite` command.
 
 ---
+**Wagtail Admin Dashboard**  
+![Admin Dashboard](/admin_dash.png)
 
 ## Table of Contents
 
